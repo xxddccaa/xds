@@ -1,0 +1,6 @@
+bin/
+*.swp
+*.swo
+*~
+.DS_Store
+cmd/xds/main.go.backup
